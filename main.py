@@ -1,6 +1,8 @@
 import os
 
-ENTRY = "2:07 a.m. alert: -$212.00 for a haunted doll. Balance: $6.47. Hi, it's your account \u2014 she better pay rent Friday, because I can't."
+ENTRY = "2:07 a.m. alert: -$212.00 HAUNTED DOLL. Balance: $6.47. Hi, it's your account. She pays rent Friday or I close us both. Reply STOP to exorcise."
+
+assert "\n" not in ENTRY and len(ENTRY) < 180, "entry must be one line under 180 chars"
 
 
 def main():
